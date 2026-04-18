@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Test Cumpleaños</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div id="inicio" class="pantalla">
+    <h1>🎉 ¡Feliz Cumpleaños Mi japonesa MJ! 🎉</h1>
+    <h2>Hoy 19 de Abril </h2>
+    <p>Te hice este regalo con todo mi cariño que tengas un día increíble  🎂✨</p>
+
+    <button id="btnInicio" onclick="iniciarTest()">Iniciar Test</button>
+    <img src="img/spiderflores.jpg" class="imgInicio">
+</div>
+
+<div id="test" class="container" style="display:none;">
+    <h1>Test para la princesa uwu</h1>
+
+    <div class="barra">
+        <div id="progreso"></div>
+    </div>
+
+    <h2 id="nivel"></h2>
+    <p id="pregunta"></p>
+
+    <div id="opciones"></div>
+
+    <!-- IMAGEN ABAJO -->
+    <div class="contenedor-img">
+        <img id="imagenPregunta">
+    </div>
+
+    <h2 id="mensajeError" style="display:none;">😤 YA PS</h2>
+</div>
+
+<div id="final" style="display:none; text-align:center; padding:20px;">
+    <div class="final-flex">
+    <div id="mensajeFinal" class="mensajeFinal"></div>
+
+    <img src="img/mj.png" class="imgFinal">
+</div>
+
+    <button id="btnFinal" onclick="mostrarVideo()" style="display:none;">
+        🎁 Ver sorpresa final
+    </button>
+
+    <button id="btnCancion" onclick="mostrarCancion()" style="display:none;">
+    🎶 Te dedico esta canción
+</button>
+
+    <div id="videoFinal" style="display:none;">
+        <div id="videoCancion" style="display:none;">
+    <h1>🎶 Made in Japan 🎶</h1>
+    <video width="400" controls>
+        <source src="video/chica en japon nwn.mp4" type="video/mp4">
+    </video>
+</div>
+        <h1>🎉 Feliz Cumpleaños 🎉</h1>
+        <video width="400" controls autoplay>
+            <source src="video/cumpleaños.mp4" type="video/mp4">
+        </video>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

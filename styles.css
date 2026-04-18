@@ -1,0 +1,147 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #8b0000, #ff4d4d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.pantalla {
+    text-align: center;
+    color: white;
+}
+
+#btnInicio {
+    padding: 20px 40px;
+    font-size: 22px;
+    background: #b22222;
+    color: white;
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.imgInicio {
+    display: block;
+    margin: 20px auto;
+    width: 250px;
+}
+
+.container {
+    background: #fff5e6;
+    padding: 25px;
+    border-radius: 20px;
+    width: 400px;
+    text-align: center;
+}
+
+/* BOTONES */
+.opcion {
+    display: block;
+    width: 100%;
+    background: white;
+    margin: 12px 0;
+    padding: 18px;
+    border-radius: 12px;
+    border: 2px solid transparent;
+    cursor: pointer;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.seleccionado {
+    border: 2px solid #b22222;
+    background: #ffe5e5;
+}
+
+/* BARRA */
+.barra {
+    width: 100%;
+    height: 10px;
+    background: #ddd;
+    border-radius: 10px;
+}
+
+#progreso {
+    height: 100%;
+    width: 0%;
+    background: #00cc88;
+    border-radius: 10px;
+}
+
+/* 🔥 CONTENEDOR CENTRADO */
+.contenedor-img {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+#imagenPregunta {
+    display: none;
+    width: 250px;
+}
+
+/* ERROR */
+#mensajeError {
+    color: red;
+    animation: vibrar 0.3s infinite;
+}
+
+@keyframes vibrar {
+    0% { transform: translate(1px, 1px); }
+    50% { transform: translate(-1px, -1px); }
+    100% { transform: translate(1px, -1px); }
+}
+
+/* FINAL */
+.mensajeFinal {
+    font-family: 'Dancing Script', cursive;
+    font-size: 22px;
+    color: white;
+    max-width: 700px;
+    margin: 20px auto;
+}
+
+#btnFinal {
+    margin-top: 20px;
+    padding: 15px 30px;
+    font-size: 18px;
+    background: #ff4d4d;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+
+    /* CONTENEDOR FINAL TEXTO + IMAGEN */
+.final-flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap; /* 👈 en celular baja */
+}
+
+/* IMAGEN FINAL */
+.imgFinal {
+    width: 200px;
+    border-radius: 15px;
+}
+
+/* TEXTO */
+.mensajeFinal {
+    max-width: 400px;
+    text-align: left;
+}
+}
+#btnCancion {
+    margin-top: 10px;
+    padding: 15px 30px;
+    font-size: 18px;
+    background: #8b0000;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
